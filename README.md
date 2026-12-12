@@ -5,6 +5,7 @@ Static marketing site for **Ashvale SMP**, a Java & Bedrock cross-play Minecraft
 | | |
 |---|---|
 | **Live site** | https://senecca.net/ |
+| **GitHub Pages** | https://lw-xiong.github.io/ashvale-smp/ |
 | **Server address** | `mc.senecca.net` |
 | **Store** | https://shop.senecca.net/ |
 | **Stack** | Plain HTML + CSS + JavaScript, no build step, no dependencies |
