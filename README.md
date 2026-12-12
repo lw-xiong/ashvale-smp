@@ -9,7 +9,7 @@ Static marketing site for **Ashvale SMP**, a Java & Bedrock cross-play Minecraft
 | **Server address** | `mc.senecca.net` |
 | **Store** | https://shop.senecca.net/ |
 | **Stack** | Plain HTML + CSS + JavaScript, no build step, no dependencies |
-| **Pages** | Single page (`index.html`), GitHub Pages ready |
+| **Pages** | Single page (`site/index.html`), GitHub Pages ready |
 
 ![Ashvale SMP hero](assets/screenshots/hero.png)
 
@@ -19,7 +19,7 @@ Static marketing site for **Ashvale SMP**, a Java & Bedrock cross-play Minecraft
 
 A one-page landing site for a friend Minecraft server. It tells players what the server is, what hardware it runs on, how to join from Java or Bedrock, and what the community rules are — then gets out of the way.
 
-Everything ships as static files. There is no bundler, no framework, no `package.json`, and no runtime backend. Open `index.html` and it works.
+Everything ships as static files. There is no bundler, no framework, no `package.json`, and no runtime backend. Open `site/index.html` and it works.
 
 ## Features
 
@@ -47,7 +47,7 @@ Everything ships as static files. There is no bundler, no framework, no `package
 
 ```
 .
-├── index.html              # The entire site — markup, styles, and scripts
+├── site/index.html              # The entire site — markup, styles, and scripts
 ├── assets/
 │   ├── img/                # Site images, served locally (no external CDN)
 │   │   ├── logo.png            # Horizontal logo (nav + hero)
@@ -71,10 +71,10 @@ Any static file server works. From the repository root:
 
 ```bash
 python3 -m http.server 8000
-# then open http://127.0.0.1:8000/
+# then open http://127.0.0.1:8000/site/
 ```
 
-Opening `index.html` directly from disk also works. Only the auto-generated favicon needs an HTTP origin, because the browser blocks canvas pixel reads on `file://` URLs — the site falls back to the uncropped logo in that case.
+Opening `site/index.html` directly from disk also works. Only the auto-generated favicon needs an HTTP origin, because the browser blocks canvas pixel reads on `file://` URLs — the site falls back to the uncropped logo in that case.
 
 To publish changes:
 
@@ -89,7 +89,7 @@ GitHub Pages rebuilds automatically from the default branch.
 ## Deploying to GitHub Pages
 
 1. Push this repository to GitHub.
-2. **Settings → Pages → Source**: deploy from the `main` branch, root directory.
+2. **Settings → Pages → Source**: deploy from the `main` branch, the `/site` folder.
 3. The site appears at `https://<owner>.github.io/<repo>/`.
 
 ## Credits
